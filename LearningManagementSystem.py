@@ -12,3 +12,5 @@ class LearningManagementSystem:
         self.courses.remove(course)
 
     # 3. Method add_teacher
+    def add_teacher(self, teacher):
+        pass
