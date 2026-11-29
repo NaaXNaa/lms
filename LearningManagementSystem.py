@@ -3,8 +3,10 @@ class LearningManagementSystem:
         self.students = []
         self.courses = []
 
-    # 1. Method remove_student
-
+     # 1. Method remove_student
+    def remove_student(self, student):
+        self.students.remove(student)
+        
     # 2. Method remove_course
 
     # 3. Method add_teacher
