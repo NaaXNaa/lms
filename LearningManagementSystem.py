@@ -8,5 +8,7 @@ class LearningManagementSystem:
         self.students.remove(student)
         
     # 2. Method remove_course
+    def remove_course(self, course):
+        self.courses.remove(course)
 
     # 3. Method add_teacher
